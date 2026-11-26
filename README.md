@@ -27,7 +27,7 @@ ssh [ec-username]@fox.educloud.no
 **3. Set up your own interactive environment**
 Like earlier in the week, we will use `salloc` to allocate resources in an interactive enviroment:
 ```bash
-salloc --ntasks=1 --mem-per-cpu=4G --time=03:00:00  --account=ec34
+salloc --ntasks=1 --mem-per-cpu=4G --time=03:00:00  --account=ec432
 ```
 
 **4. Setting up today's working directory in your home directory**
